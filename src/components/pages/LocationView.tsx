@@ -65,6 +65,9 @@ export function LocationView(m: LocationPageModel) {
               ))}
             </div>
             <h1 className="h1">{loc.title}</h1>
+
+{loc.slug === "bangkok" && (<p>ก่อนนัดขายโน้ตบุ๊กในกรุงเทพฯ ให้แจ้งเขตที่สะดวก รุ่นเครื่อง สเปก และสภาพแบตเตอรี่ หากมีแท็บเล็ตที่ต้องการขายพร้อมกัน ควรแยกรูปและรายละเอียดของแต่ละเครื่อง ดูข้อมูล <a href="/services/sell-ipad-bangkok/">การขาย iPad ในกรุงเทพฯ</a></p>)}
+
             {areaLabel && <p className="lead">พื้นที่บริการ: {areaLabel}</p>}
             <div className="flex flex-wrap gap-3 pt-2">
               <a className="btn btn-primary" href="https://line.me/R/ti/p/@webuy" target="_blank" rel="noreferrer">แชท LINE @webuy</a>
