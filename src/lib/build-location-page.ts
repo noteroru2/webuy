@@ -123,7 +123,9 @@ export async function buildLocationPageModel(slug: string): Promise<LocationPage
   ]);
 
   const fallback = `ส่งรูป รุ่น สเปกและสภาพอุปกรณ์ไอทีจาก${[location.province, location.district].filter(Boolean).join(" ")} เพื่อประเมินเบื้องต้นทาง LINE @webuy ก่อนตกลงตรวจรับและส่งมอบ`;
-  const description = editorial?.metaDescription || optimization?.metaDescription || inferDescriptionFromHtml(location.content, fallback);
+  const description = locSlug === "bangkok"
+    ? "ขายโน้ตบุ๊กในกรุงเทพฯ ส่งรุ่น สเปก รูปตำหนิ และเขตที่สะดวกทาง LINE @webuy เพื่อประเมินเบื้องต้น รอยืนยันจุดนัดก่อนเดินทาง ร้านหลักอยู่ที่อุบลราชธานี"
+    : editorial?.metaDescription || optimization?.metaDescription || inferDescriptionFromHtml(location.content, fallback);
 
   const serviceJson = jsonLdServiceLocation(pageUrl, {
     name: `รับซื้อมือถือ โน๊ตบุ๊ค ${location.province || ""}`,
@@ -136,7 +138,7 @@ export async function buildLocationPageModel(slug: string): Promise<LocationPage
   const internalLinkReplacements = buildLocationInternalLinks(index as Parameters<typeof buildLocationInternalLinks>[0], locSlug);
   const contentHtml = addInternalLinks(editorial?.contentHtml ?? withImages, internalLinkReplacements, siteUrl());
 
-  const pageTitle = `${String(publishedLocation.title || "พื้นที่บริการ")} | WEBUY HUB`;
+  const pageTitle = locSlug === "bangkok" ? "รับซื้อโน๊ตบุ๊ค กรุงเทพฯ ส่งรูปเช็กราคาก่อนนัด | WEBUY HUB" : `${String(publishedLocation.title || "พื้นที่บริการ")} | WEBUY HUB`;
 
   return {
     title: pageTitle,
