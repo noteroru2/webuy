@@ -2,7 +2,7 @@
  * Editorial replacements for legacy WordPress location pages whose published
  * claims (instant payout / guaranteed at-home collection) are not verified.
  *
- * Deliberately narrow: only these three audited URLs are overridden. This
+ * Deliberately narrow: only these audited URLs are overridden. This
  * does not alter the source WP export, slugs, canonicals, or indexation.
  * Review actual fulfilment evidence before adding more areas.
  */
@@ -13,6 +13,19 @@ export type LocationEditorial = {
 };
 
 const LOCATION_EDITORIAL: Record<string, LocationEditorial> = {
+  krabi: {
+    title: "รับซื้อโน๊ตบุ๊ค กระบี่ ส่งรุ่นและรูปเช็กราคาก่อนขาย",
+    metaDescription:
+      "ขายโน๊ตบุ๊คมือสองจากกระบี่ ส่งรุ่น CPU RAM SSD รูปตำหนิและอำเภอทาง LINE @webuy เพื่อประเมินก่อนตกลงวิธีตรวจรับและจัดส่ง ร้านหลักอยู่ที่อุบลราชธานี",
+    contentHtml: [
+      "<p>หากต้องการขายโน๊ตบุ๊คมือสองจากกระบี่ รวมถึงอำเภอเมืองกระบี่ ให้เริ่มจากส่งข้อมูลเครื่องทาง LINE @webuy เพื่อประเมินเบื้องต้นกับ WEBUY HUB ของบริษัท อำพล เทรดดิ้ง จำกัด หน้าร้านหลักอยู่จังหวัดอุบลราชธานี ไม่ได้อ้างว่ามีหน้าร้านประจำในกระบี่</p>",
+      "<h3>ส่งข้อมูลอะไรเพื่อเช็กราคาโน๊ตบุ๊ค</h3>",
+      "<ul><li>ชื่อรุ่นเต็ม CPU, RAM, SSD และการ์ดจอถ้ามี พร้อมรูปตัวเครื่อง</li><li>รูปจอ บานพับ คีย์บอร์ด ที่ชาร์จ และอาการที่เคยพบ</li><li>ระบุอำเภอที่สินค้าอยู่และอุปกรณ์ที่มี โดยไม่ส่งรหัสผ่านหรือ OTP</li></ul>",
+      "<h3>ก่อนส่งเครื่องจากกระบี่</h3>",
+      "<p>รอให้ร้านตรวจข้อมูลและแจ้งราคาเบื้องต้นก่อนตกลงว่าจะส่งพัสดุหรือนัดตรวจตามความเหมาะสม ยืนยันผู้รับ วิธีบรรจุ ค่าส่ง เงื่อนไขส่งคืน และวิธีชำระเงินเป็นข้อความก่อนส่งเครื่อง ราคาสุดท้ายต้องยืนยันหลังตรวจสภาพจริง</p>",
+      "<p>หากขายมือถือ แท็บเล็ต หรือคอมด้วย ให้แยกรูปและสเปกของแต่ละเครื่องเพื่อให้ประเมินได้ตรงรายการ เริ่มต้นที่ <a href=\"https://line.me/R/ti/p/@webuy\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LINE @webuy</a> หรือดู <a href=\"/locations/\">พื้นที่และขั้นตอนติดต่อ</a></p>",
+    ].join("\n"),
+  },
   chonburi: {
     title: "ขายโน๊ตบุ๊ค คอม มือถือจากชลบุรี ส่งรูปประเมินก่อนส่งมอบ",
     metaDescription:
