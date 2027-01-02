@@ -13,6 +13,7 @@ function findOutput(relativePath) {
 }
 
 const slugs = {
+  krabi: "รับซื้อโน๊ตบุ๊ค กระบี่ ส่งรุ่นและรูปเช็กราคาก่อนขาย",
   chonburi: "ขายโน๊ตบุ๊ค คอม มือถือจากชลบุรี",
   yala: "ขายมือถือ โน๊ตบุ๊ค และคอมจากยะลา",
   "maha-sarakham": "ขายโน๊ตบุ๊ค iPad คอมจากมหาสารคาม",
@@ -50,4 +51,4 @@ const indexHtml = findOutput("locations/index.html");
 assert(indexHtml.includes("ส่งรูปเช็กราคาได้ก่อน"), "Location index still uses old headline");
 assert(!indexHtml.includes("นัดรับถึงบ้านทั่วไทย"), "Unverified nationwide guarantee persists");
 
-console.log("PASS: 3 protected location editorials, 3 canonicals, LINE CTAs and location index.");
+console.log("PASS: 4 protected location editorials, 4 canonicals, LINE CTAs and location index.");
