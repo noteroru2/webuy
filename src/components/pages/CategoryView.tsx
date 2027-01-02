@@ -42,7 +42,9 @@ export function CategoryView(m: CategoryPageModel) {
             <span className="badge">{termName}</span>
           </div>
 
-          <h1 className="h1">รับซื้อ {termName}</h1>
+          <h1 className="h1">{m.catSlug === "notebook" ? "รับซื้อโน๊ตบุ๊คมือสอง" : m.catSlug === "computer" ? "รับซื้อคอมพิวเตอร์มือสอง" : m.catSlug === "camera" ? "รับซื้อกล้องมือสองและเลนส์" : `รับซื้อ ${termName}`}</h1>
+
+          {m.coreIntake && <p className="lead">{m.coreIntake} ไม่ต้องส่งรหัสผ่านหรือข้อมูลส่วนบุคคลเพื่อขอราคาเบื้องต้น ราคาสุดท้ายและวิธีส่งมอบยืนยันหลังตกลงกับทีมงาน</p>}
 
           {termDescHtml ? (
             termDescHtml.includes("<") ? (
